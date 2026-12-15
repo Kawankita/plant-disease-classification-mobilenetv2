@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Dataset & kredensial
+dataset/
+PlantVillage/
+*.zip
+kaggle.json
+.kaggle/
+
+# Model hasil training (upload lewat GitHub Releases / Git LFS)
+*.pth
+*.pt
+model_output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
